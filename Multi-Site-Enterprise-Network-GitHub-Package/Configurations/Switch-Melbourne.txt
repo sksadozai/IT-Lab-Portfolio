@@ -1,0 +1,36 @@
+! Melbourne Office Switch — supplied running-config
+! Cisco 2960-24TT / Packet Tracer
+!
+version 15.0
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+hostname Switch
+!
+spanning-tree mode pvst
+spanning-tree extend system-id
+!
+interface FastEthernet0/1
+ switchport mode trunk
+!
+interface FastEthernet0/2
+ switchport access vlan 10
+ switchport mode access
+ switchport voice vlan 20
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+line con 0
+!
+line vty 0 4
+ login
+line vty 5 15
+ login
+!
+end
+!
+! VLAN database observed:
+! VLAN 10 DATA — active; Fa0/2
+! VLAN 20 VOICE — active; Fa0/2

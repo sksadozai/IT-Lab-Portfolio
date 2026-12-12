@@ -1,0 +1,2 @@
+Add your genuine Packet Tracer screenshots to this folder when ready.
+Suggested shots are listed in Documentation/Implementation-Notes.md.

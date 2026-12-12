@@ -1,0 +1,14 @@
+! Sydney Office Switch — available configuration excerpt only
+! Cisco 2960-24TT / Packet Tracer
+! NOTE: A complete show running-config was not supplied for this switch.
+!
+interface FastEthernet0/1
+ switchport mode trunk
+!
+! Observed VLAN database:
+! VLAN 10 DATA — active; Fa0/2
+! VLAN 20 VOICE — active; Fa0/2
+!
+! Obtain the complete configuration in Packet Tracer with:
+! enable
+! show running-config
